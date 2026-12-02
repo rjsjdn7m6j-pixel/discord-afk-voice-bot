@@ -51,7 +51,7 @@ client.once('ready', async () => {
   logger.info('Logged in as ' + client.user.tag);
   logger.info('Serving ' + client.guilds.cache.size + ' guild(s)');
 
-  client.user.setActivity('AFK in Voice', { type: ActivityType.Custom });
+  client.user.setActivity('meme', { type: ActivityType.Custom });
 
   try {
     voiceManager = new VoiceManager(client, VOICE_CHANNEL_ID, RECONNECT_DELAY);
